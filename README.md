@@ -200,8 +200,6 @@ Streamlit prints a local URL (by default `http://localhost:8501`). Open it in yo
   - Add a pinned `requirements.txt` for reproducible environments
   - Deploy the app and add the public link at the top of this README
 
----
 
-## Author
 
-[@Ambika1794](https://github.com/Ambika1794)
+
